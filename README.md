@@ -11,7 +11,7 @@
 ---
 
 ```console
-> Last login: Mon Dec  7 21:55:57 2026 from github.com
+> Last login: Tue Dec  8 20:30:01 2026 from github.com
 ╭─────────────────────────────────────────────────────────╮
 │                                                         │
 │   sean@seanyang.ca:~$ whoami                            │
@@ -21,7 +21,7 @@
 │                                                         │
 │   sean@seanyang.ca:~$ cat now.txt                       │
 │                                                         │
-│   Research Assistant @ UWaterloo                        │
+│   Member of Technical Staff Intern @ Medra              │
 │                                                         │
 │   sean@seanyang.ca:~$ echo $DEGREE_PROGRESS             │
 │                                                         │
