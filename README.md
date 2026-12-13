@@ -11,7 +11,7 @@
 ---
 
 ```console
-> Last login: Sun Dec 13 00:10:51 2026 from github.com
+> Last login: Sun Dec 13 23:50:48 2026 from github.com
 ╭─────────────────────────────────────────────────────────╮
 │                                                         │
 │   sean@seanyang.ca:~$ whoami                            │
@@ -26,7 +26,7 @@
 │   sean@seanyang.ca:~$ echo $DEGREE_PROGRESS             │
 │                                                         │
 │   BSE @ UWaterloo · Class of '30                        │
-│   [█████░░░░░░░░░░░░░░░] 27%                            │
+│   [██████░░░░░░░░░░░░░░] 28%                            │
 │                                                         │
 │   sean@seanyang.ca:~$ █                                 │
 │                                                         │
